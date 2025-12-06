@@ -1,24 +1,24 @@
 function Testimonials() {
   const testimonials = [
     {
-      name: "María González",
-      role: "CEO de StartupXYZ",
-      text: "Esta herramienta transformó nuestra forma de trabajar. Ahorramos 20 horas semanales y la productividad aumentó un 45%.",
-      avatar: "https://images.unsplash.com/photo-1592621385612-4d7129426394?w=150&h=150&fit=crop&crop=face&auto=format",
+      name: "Dafne Blanco",
+      role: "CEO de la revista VOGUE",
+      text: "La marca de Seraphina ha revolucionado el mundo del maquillaje. Sus productos no solo son innovadores, sino que también respetan el medio ambiente.",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D",
       rating: 5
     },
     {
-      name: "Carlos Ruiz",
-      role: "Director de Marketing",
-      text: "La mejor inversión que hemos hecho. El ROI fue visible desde el primer mes y nuestro equipo duplicó su eficiencia.",
-      avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face&auto=format",
+      name: "Elías Gómez",
+      role: "Director de Marketing digital",
+      text: "La mejor inversión que hemos hecho. Los mejores productos y un servicio al cliente inigualable.",
+      avatar: "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D",
       rating: 5
     },
     {
-      name: "Ana Martínez",
-      role: "Gerente de Operaciones",
-      text: "Soporte excepcional y plataforma intuitiva. Nuestro equipo lo adoptó inmediatamente sin entrenamiento extensivo.",
-      avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=150&h=150&fit=crop&crop=face&auto=format",
+      name: "Luisa Fernández",
+      role: "Gerente de Glamour",
+      text: "Exelente calidad y resultados visibles. Mis clientes están encantados con los productos de Seraphina.",
+      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D",
       rating: 4
     }
   ];
@@ -46,11 +46,11 @@ function Testimonials() {
         
         {/* Header - Más compacto */}
         <div className="text-center mb-12">
-          <h2 className="text-2xl md:text-3xl font-bold text-primary-600 mb-3">
+          <h2 className="text-2xl md:text-3xl font-bold text-purple-600 mb-3">
             Lo que dicen nuestros clientes
           </h2>
           <p className="text-base text-gray-600 max-w-2xl mx-auto">
-            Empresas que han transformado sus operaciones
+            Opniones de quienes han experimentado la diferencia al usar Seraphina.
           </p>
         </div>
         
@@ -106,29 +106,6 @@ function Testimonials() {
             </div>
           ))}
         </div>
-
-        {/* Métricas - Más compactas */}
-        <div className="mt-12 bg-white rounded-xl shadow-md p-6 max-w-4xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            <div>
-              <div className="text-2xl font-bold text-blue-600 mb-1">4.9/5</div>
-              <div className="text-gray-600 text-xs">Rating Promedio</div>
-            </div>
-            <div>
-              <div className="text-2xl font-bold text-blue-600 mb-1">10K+</div>
-              <div className="text-gray-600 text-xs">Clientes</div>
-            </div>
-            <div>
-              <div className="text-2xl font-bold text-blue-600 mb-1">98%</div>
-              <div className="text-gray-600 text-xs">Retención</div>
-            </div>
-            <div>
-              <div className="text-2xl font-bold text-blue-600 mb-1">24/7</div>
-              <div className="text-gray-600 text-xs">Soporte</div>
-            </div>
-          </div>
-        </div>
-        
       </div>
     </section>
   );

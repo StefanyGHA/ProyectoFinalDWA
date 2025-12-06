@@ -3,9 +3,9 @@ import { FaRocket, FaPlay, FaCheck } from 'react-icons/fa';
 
 function Hero() {
   const features = [
-    { icon: FaCheck, text: "Implementación rápida" },
-    { icon: FaCheck, text: "Soporte experto" },
-    { icon: FaCheck, text: "Resultados medibles" }
+    { icon: FaCheck, text: "Efectividad" },
+    { icon: FaCheck, text: "Precio accesible" },
+    { icon: FaCheck, text: "Calidad" }
   ];
 
   return (
@@ -18,20 +18,19 @@ function Hero() {
             {/* Título principal - Reducido y más legible */}
             <div className="space-y-3">
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight tracking-tight">
-                Transforma tu Negocio con{' '}
+                Cambia tus expectativas con nuevo {' '}
                 <span className="bg-linear-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
-                  Tecnología
+                  Maquillaje
                 </span>
               </h1>
               <p className="text-sm lg:text-base text-gray-600 leading-relaxed">
-                La solución integral que revolucionará tu forma de trabajar
+                La solución a tu busqueda de maquillaje ideal está aquí.
               </p>
             </div>
 
             {/* Descripción - Tipografía más pequeña */}
             <p className="text-xs text-gray-500 leading-relaxed">
-              Más de 10,000 empresas confían en nuestra plataforma para impulsar
-              su crecimiento con tecnología de vanguardia.
+              Más de diesmil personas ya han mejorado su apariencia con nuestros productos de alta calidad y asesoría personalizada.
             </p>
 
             {/* Lista de características - Más compacta */}
@@ -54,16 +53,16 @@ function Hero() {
                 size="sm"
                 className="flex items-center gap-2"
               >
-                <FaRocket className="w-4 h-4" />
-                Comenzar Ahora
+                < img src='https://cdn-icons-png.flaticon.com/128/12001/12001328.png' className="w-4 h-4" />
+                Ver categorias 
               </Button>
               <Button
                 variant="outline"
                 size="sm"
                 className="flex items-center gap-2"
               >
-                <FaPlay className="w-4 h-4" />
-                Ver Demo
+                <img src='https://cdn-icons-png.flaticon.com/128/3258/3258588.png' className="w-4 h-4" />
+                Hacer cita
               </Button>
             </div>
 
@@ -71,7 +70,7 @@ function Hero() {
             <div className="pt-1">
               <p className="text-xs text-gray-400 flex items-center gap-1">
                 <span className="text-green-500">✓</span>
-                Implementación garantizada en 30 días
+                Cambios y devoluciones fáciles en 30 días
               </p>
             </div>
           </div>
@@ -80,28 +79,13 @@ function Hero() {
           <div className="relative">
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80"
+                src="https://plus.unsplash.com/premium_photo-1723647622000-b0cd9093306c?q=80&w=1140&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                 alt="Dashboard de analytics moderno"
                 className="w-full h-full object-cover"
                 loading="eager"
               />
             </div>
-
-            {/* Elementos flotantes */}
-            <div className="absolute -top-3 -left-3 bg-white rounded-lg shadow-lg px-3 py-2 border border-gray-100">
-              <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                <span className="text-xs font-semibold text-gray-700">+45% ROI</span>
-              </div>
-            </div>
-
-            <div className="absolute -bottom-3 -right-3 bg-white rounded-lg shadow-lg px-3 py-2 border border-gray-100">
-              <div className="text-center">
-                <div className="text-sm font-bold text-blue-600">10K+</div>
-                <div className="text-xs text-gray-500">Empresas</div>
-              </div>
-            </div>
-
+            
             {/* Elementos decorativos*/}
             <div className="absolute -z-10 top-8 -right-8 w-24 h-24 bg-blue-100 rounded-full opacity-30"></div>
             <div className="absolute -z-10 bottom-8 -left-8 w-20 h-20 bg-purple-100 rounded-full opacity-30"></div>

@@ -5,13 +5,13 @@ function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   
   return (
-    <header className="bg-linear-to-r from-blue-600 to-purple-600 text-white shadow-lg sticky top-0 z-50 backdrop-blur-sm bg-opacity-95">
+    <header className="bg-linear-to-r from-pink-600 to-purple-600 text-white shadow-lg sticky top-0 z-50 backdrop-blur-sm bg-opacity-95">
       <nav className="container mx-auto px-4 lg:px-8 py-4">
         <div className="flex justify-between items-center">
           
           {/* Logo */}
           <div className="text-2xl md:text-3xl font-bold font-display">
-            TechPro
+            Seraphina
           </div>
           
           {/* Desktop Menu - Oculto en móvil */}
@@ -20,7 +20,7 @@ function Header() {
               Inicio
             </li>
             <li className="hover:text-blue-200 transition-colors cursor-pointer font-medium">
-              Características
+              Categorias
             </li>
             <li className="hover:text-blue-200 transition-colors cursor-pointer font-medium">
               Precios
@@ -30,10 +30,10 @@ function Header() {
             </li>
           </ul>
           
-          {/* CTA Desktop */}
+          {/* Desktop */}
           <div className="hidden md:block">
             <Button variant="accent" size="md">
-              Probar Gratis
+              Comprar online
             </Button>
           </div>
           
@@ -65,7 +65,7 @@ function Header() {
               Inicio
             </li>
             <li className="hover:text-blue-200 transition-colors cursor-pointer font-medium px-2">
-              Características
+              Categorias
             </li>
             <li className="hover:text-blue-200 transition-colors cursor-pointer font-medium px-2">
               Precios
@@ -75,7 +75,7 @@ function Header() {
             </li>
             <li className="pt-2">
               <Button variant="accent" size="md" fullWidth>
-                Probar Gratis
+                Comprar online
               </Button>
             </li>
           </ul>

@@ -7,34 +7,34 @@ import { AiFillSetting, AiFillFormatPainter } from "react-icons/ai";
 function Features() {
   const features = [
     {
-      icon: <MdOutlineElectricBolt/>,
-      title: "Velocidad Increíble",
-      description: "Optimizado para cargar en milisegundos"
+      icon: <img src="https://cdn-icons-png.flaticon.com/128/8946/8946570.png" alt="" /> ,
+      title: "SkinCare",
+      description: "Para una piel radiante y saludable"
     },
     {
-      icon: <TiLockClosed/>,
-      title: "Seguridad Total",
-      description: "Protección de datos de nivel empresarial"
+      icon: <img src="https://cdn-icons-png.flaticon.com/128/14898/14898112.png" alt="" />,
+      title: "Bases",
+      description: "Para una cobertura duradera y segura"
     },
     {
-      icon: <RiCellphoneFill />,
-      title: "100% Responsive",
-      description: "Funciona perfectamente en todos los dispositivos"
+      icon: <img src="https://cdn-icons-png.flaticon.com/128/6767/6767477.png" alt="" />,
+      title: "Labiales",
+      description: "Colores vibrantes que duran todo el día"
     },
     {
-      icon: <AiFillFormatPainter/>,
-      title: "Diseño Moderno",
-      description: "Interfaz intuitiva y atractiva"
+      icon: <img src="https://cdn-icons-png.flaticon.com/128/2210/2210769.png" alt="" />,
+      title: "Glosses",
+      description: "Para un brillo irresistible"
     },
     {
-      icon: <AiFillSetting />,
-      title: "Fácil Integración",
-      description: "Compatible con tus herramientas favoritas"
+      icon: <img src="https://cdn-icons-png.flaticon.com/128/3461/3461618.png" alt="" />,
+      title: "Delineadores",
+      description: "Para una mirada poderosa y definida"
     },
     {
-      icon: <IoStatsChart />,
-      title: "Analytics Avanzado",
-      description: "Métricas en tiempo real de tu negocio"
+      icon: <img src="https://cdn-icons-png.flaticon.com/128/545/545176.png" alt="" />,
+      title: "Sombras",
+      description: "Para ojos que capturan todas las miradas"
     }
   ];
 
@@ -45,10 +45,10 @@ function Features() {
         {/* Título de Sección - Más compacto */}
         <div className="text-center mb-12">
           <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-            Características Principales
+            Categorias Principales
           </h2>
           <p className="text-base text-gray-600 max-w-2xl mx-auto">
-            Todo lo que necesitas para llevar tu negocio al siguiente nivel
+            El maquillaje es una forma de expresión personal que realza la belleza natural y permite experimentar con diferentes estilos.
           </p>
         </div>
         

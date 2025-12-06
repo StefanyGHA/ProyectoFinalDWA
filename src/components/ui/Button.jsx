@@ -18,8 +18,8 @@ const Button = ({
   
   const variants = {
     primary: `
-      bg-gradient-to-r from-blue-600 to-purple-600 
-      text-white hover:from-blue-700 hover:to-purple-700 
+      bg-gradient-to-r from-purple-600 to-purple-600 
+      text-white hover:from-pink-700 hover:to-purple-700 
       shadow-lg hover:shadow-xl
       focus:ring-blue-500
     `,
@@ -30,10 +30,10 @@ const Button = ({
       focus:ring-gray-700
     `,
     accent: `
-      bg-yellow-400 text-gray-900 
-      hover:bg-yellow-500 
+      bg-pink-400 text-gray-900 
+      hover:bg-pink-500 
       shadow-md hover:shadow-lg
-      focus:ring-yellow-400
+      focus:ring-pink-400
     `,
     outline: `
       border-2 border-blue-600 text-blue-600 

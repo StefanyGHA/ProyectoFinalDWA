@@ -2,7 +2,7 @@ import { RiInstagramLine } from "react-icons/ri";
 import { FaXTwitter, FaFacebookF, FaHeart} from "react-icons/fa6";
 function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-300 py-12">
+    <footer className="bg-purple-800 text-white py-12">
       <div className="container mx-auto px-4">
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
@@ -10,10 +10,10 @@ function Footer() {
           {/* Columna 1: Branding */}
           <div>
             <h3 className="text-white text-2xl font-bold mb-4">
-              TechPro
+              Seraphina
             </h3>
             <p className="text-sm leading-relaxed">
-              Soluciones tecnológicas que impulsan tu negocio hacia el futuro.
+              Cuidamos tu belleza y bienestar con productos naturales y efectivos.
             </p>
             <div className="flex gap-4 mt-6">
               <a href="#" className="hover:text-blue-400 transition-colors text-2xl">
@@ -34,10 +34,10 @@ function Footer() {
               Producto
             </h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Características</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Precios</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Casos de Uso</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Integraciones</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Categorias</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Precios</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Tipo de Uso</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Integraciones</a></li>
             </ul>
           </div>
           
@@ -47,10 +47,10 @@ function Footer() {
               Empresa
             </h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Sobre Nosotros</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Carreras</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Blog</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Contacto</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Sobre Nosotros</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Sucursales</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Envios</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Contacto</a></li>
             </ul>
           </div>
           
@@ -60,10 +60,10 @@ function Footer() {
               Legal
             </h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Privacidad</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Términos</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Seguridad</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Cookies</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Privacidad</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Términos</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Seguridad</a></li>
+              <li><a href="#" className="text-white-400 hover:text-white transition-colors">Cookies</a></li>
             </ul>
           </div>
           
@@ -72,7 +72,7 @@ function Footer() {
         {/* Copyright */}
         <div className="border-t border-gray-800 pt-8 flex items-center justify-center flex-wrap gap-1" >
           <p className="text-xs text-center "> 
-            © 2025 TechPro. Todos los derechos reservados. | Hecho con <FaHeart className="inline text-red-500 mx-1" /> y Tailwind CSS
+            © 2025 Seraphina. Todos los derechos reservados.
           </p>
         </div>
         

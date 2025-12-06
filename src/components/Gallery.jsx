@@ -2,39 +2,39 @@ function Gallery() {
   const images = [
     {
       id: 1,
-      category: "Trabajo en Equipo",
-      description: "Colaboración efectiva en entornos modernos",
-      imageUrl: "https://plus.unsplash.com/premium_photo-1661963828727-823941143490?w=600&h=750&fit=crop&auto=format",
+      category: "Labial rojo",
+      description: "Larga duración y color vibrante",
+      imageUrl: "https://images.unsplash.com/photo-1542452255191-c85a98f2c5d1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     },
     {
       id: 2,
-      category: "Reuniones",
-      description: "Sesiones de trabajo colaborativas",
-      imageUrl: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&h=800&fit=crop&auto=format",
+      category: "Gloss",
+      description: "Para un brillo irresistible",
+      imageUrl: "https://images.unsplash.com/photo-1631214524049-0ebbbe6d81aa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bWFrZXVwJTIwcHJvZHVjdHN8ZW58MHx8MHx8fDA%3D",
     },
     {
       id: 3,
-      category: "Liderazgo",
-      description: "Dirigiendo equipos hacia el éxito",
-      imageUrl: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=700&fit=crop&auto=format",
+      category: "Base",
+      description: "Cobertura perfecta y acabado natural",
+      imageUrl: "https://images.unsplash.com/photo-1557205465-f3762edea6d3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fG1ha2V1cCUyMHByb2R1Y3RzfGVufDB8fDB8fHww",
     },
     {
       id: 4,
-      category: "Planificación",
-      description: "Estrategias y planeación detallada",
-      imageUrl: "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=600&h=750&fit=crop&auto=format",
+      category: "Rimel",
+      description: "Duración todo el día",
+      imageUrl: "https://images.unsplash.com/photo-1631214540553-ff044a3ff1d4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG1ha2V1cCUyMHByb2R1Y3RzfGVufDB8fDB8fHww",
     },
     {
       id: 5,
-      category: "Soporte",
-      description: "Atención al cliente especializada",
-      imageUrl: "https://images.unsplash.com/photo-1542751110-97427bbecf20?w=600&h=800&fit=crop&auto=format",
+      category: "Sombras",
+      description: "Picmentación intensa y fácil aplicación",
+      imageUrl: "https://images.unsplash.com/photo-1625093525885-282384697917?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bWFrZXVwJTIwcHJvZHVjdHN8ZW58MHx8MHx8fDA%3D",
     },
     {
       id: 6,
-      category: "Innovación",
-      description: "Explorando nuevas tecnologías",
-      imageUrl: "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=700&fit=crop&auto=format",
+      category: "Corrector",
+      description: "Larga duración y alta cobertura",
+      imageUrl: "https://images.unsplash.com/photo-1598412795976-9c195182ee01?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bWFrZXVwJTIwcHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D",
     }
   ];
 
@@ -45,10 +45,10 @@ function Gallery() {
         {/* Header -*/}
         <div className="text-center mb-12">
           <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-            Nuestro Trabajo en Acción
+            Nuestros Productos Destacados
           </h2>
           <p className="text-base text-gray-600 max-w-2xl mx-auto">
-            Descubre cómo transformamos negocios con soluciones innovadoras
+            Los mejores productos en maquillaje que realzan tu belleza!
           </p>
         </div>
 
@@ -62,7 +62,7 @@ function Gallery() {
               <div className="relative overflow-hidden rounded-xl shadow-md group cursor-pointer hover:shadow-xl transition-all duration-500">
 
                 {/* Imagen */}
-                <div className="aspect-3/4 overflow-hidden rounded-xl group">
+                <div className="aspect-square overflow-hidden rounded-xl group">
                   <img
                     src={image.imageUrl}
                     alt={`${image.category} - ${image.description}`}
@@ -103,13 +103,13 @@ function Gallery() {
           <div className="bg-linear-to-r from-blue-50 to-purple-50 rounded-xl px-5 py-5">
             <div className="max-w-2xl mx-auto">
               <h3 className="text-xl font-bold text-gray-900 mb-3">
-                ¿Listo para transformar tu negocio?
+                ¿Estas list@ para comprar el mejor maquillaje, con la mejor asesoria?
               </h3>
               <p className="text-sm text-gray-600 mb-5">
-                Agenda una demostración personalizada y descubre cómo podemos ayudarte
+                Agenda una cita personalizada y descubre cómo podemos ayudarte
               </p>
-              <button className="bg-linear-to-r from-blue-600 to-purple-600 text-white px-6 py-2.5 rounded-full font-semibold hover:from-blue-700 hover:to-purple-700 transition-all duration-300 transform hover:scale-105 shadow-lg text-sm">
-                Solicitar demo gratuita
+              <button className="bg-linear-to-r from-pink-400 to-purple-600 text-white px-6 py-2.5 rounded-full font-semibold hover:from-pink-700 hover:to-pink-700 transition-all duration-300 transform hover:scale-105 shadow-lg text-sm">
+                Solicitar cita gratuita
               </button>
 
             </div>
